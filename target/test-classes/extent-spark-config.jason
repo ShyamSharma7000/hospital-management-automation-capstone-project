@@ -1,0 +1,8 @@
+{
+  "theme": "standard",
+  "encoding": "utf-8",
+  "protocol": "HTTPS",
+  "timelineEnabled": true,
+  "documentTitle": "OpenMRS Test Report",
+  "reportName": "OpenMRS Automation - Cucumber/TestNG"
+}
